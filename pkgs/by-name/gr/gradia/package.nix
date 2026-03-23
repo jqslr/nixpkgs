@@ -34,6 +34,10 @@ python3Packages.buildPythonApplication (finalAttrs: {
     hash = "sha256-iYqMuqq2AmrdNMa7dkDUGg1+gCG7wL/rDEdWAPfcQnw=";
   };
 
+  patches = [
+    ./0001-fix-image_stack-action-target-type.patch
+  ];
+
   nativeBuildInputs = [
     meson
     ninja
